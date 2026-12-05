@@ -9,7 +9,6 @@ export function AboutSection() {
 
   return (
     <section id="about" className="panel about">
-      <div className="about-band" data-about-band="" aria-hidden="true" />
       <Scallops color="purple" align="right" />
       <Asterisk className="about-star" parallaxSpeed={-0.3} />
       <Ring className="about-ring" parallaxSpeed={0.25} />
