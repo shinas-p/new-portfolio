@@ -1,13 +1,13 @@
-/* The portrait and flat color block share the original image's aspect ratio.
-   All overrides are scoped to the hero, leaving other sections untouched. */
+/* Keep the portrait on its own intentional baseline, separate from About.
+   All portrait overrides are scoped to the hero. */
 .heroReference:global(.hero) {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: clamp(24px, 3vw, 48px);
   padding-top: clamp(28px, 4vh, 56px);
-  padding-bottom: 0;
-  padding-inline-end: 0;
+  padding-bottom: clamp(32px, 5vw, 72px);
+  padding-inline-end: clamp(18px, 5vw, 72px);
   min-height: 0;
   overflow-x: clip;
 }
@@ -24,24 +24,28 @@
 .heroReference :global(.hero-photo) {
   width: 100%;
   min-width: 0;
-  justify-content: flex-end;
-  align-self: end;
+  justify-content: center;
+  align-self: center;
 }
 
 .heroReference :global(.hero-portrait-stage) {
   position: relative;
   isolation: isolate;
-  width: min(100%, 620px, max(260px, calc((100svh - var(--nav-h) - 56px) * 0.800285)));
+  width: min(100%, 560px, max(260px, calc((100svh - var(--nav-h) - 104px) * 0.800285)));
   aspect-ratio: 1122 / 1402;
   display: block;
+  /* The original photograph ends at the waist. Finish that edge on the
+     same rounded baseline as the backing, rather than at a section seam. */
+  border-radius: 0 0 24px 24px;
+  overflow: clip;
 }
 
 .heroReference :global(.photo-block) {
   position: absolute;
-  inset: 24% 0 0 11%;
+  inset: 24% 0 0;
   background: var(--lime);
   border: 0;
-  border-radius: 0;
+  border-radius: 28px 28px 24px 24px;
   box-shadow: none;
   z-index: 0;
 }
@@ -65,9 +69,9 @@
 }
 
 .heroReference :global(.hero-ring) {
-  top: 10%;
-  right: -5%;
-  width: clamp(56px, 10vw, 136px);
+  top: 7%;
+  right: 4%;
+  width: clamp(44px, 7vw, 94px);
   height: auto;
   aspect-ratio: 1;
   border-width: clamp(4px, .6vw, 8px);
@@ -76,17 +80,17 @@
 }
 
 .heroReference :global(.hero-dots) {
-  right: 1%;
-  top: 24%;
-  width: clamp(32px, 4vw, 64px);
-  height: 26%;
+  right: 5%;
+  top: 30%;
+  width: 56px;
+  height: 84px;
   z-index: 2;
 }
 
 .pinkArc {
   position: absolute;
-  left: -11%;
-  top: 33%;
+  left: 4%;
+  top: 10%;
   width: clamp(34px, 6vw, 76px);
   aspect-ratio: 1;
   border: clamp(9px, 1.5vw, 19px) solid var(--hotpink);
@@ -102,7 +106,7 @@
   .heroReference:global(.hero) {
     grid-template-columns: minmax(0, 1fr);
     gap: clamp(24px, 4vw, 36px);
-    padding: clamp(28px, 5vw, 48px) clamp(18px, 5vw, 40px) 0;
+    padding: clamp(28px, 5vw, 48px) clamp(18px, 5vw, 40px) 40px;
   }
 
   .heroReference :global(.hero-copy) {
@@ -127,12 +131,12 @@
   }
 
   .heroReference :global(.hero-ring) {
-    right: 0;
-    width: clamp(48px, 11vw, 85px);
+    right: 5%;
+    width: clamp(44px, 11vw, 72px);
   }
 
   .pinkArc {
-    left: 0;
+    left: 4%;
     width: clamp(30px, 7vw, 58px);
   }
 }
@@ -140,7 +144,7 @@
 @media (max-width: 767px) {
   .heroReference:global(.hero) {
     gap: 24px;
-    padding: 28px 18px 0;
+    padding: 28px 18px 36px;
   }
 
   .heroReference :global(.hero-title) {
@@ -166,11 +170,20 @@
   }
 
   .heroReference :global(.hero-portrait-stage) {
-    width: min(100%, 320px);
+    width: min(100%, 300px);
   }
 
   .heroReference :global(.hero-dots) {
-    width: 34px;
+    width: 30px;
+    height: 60px;
     background-size: 10px 10px;
+  }
+}
+
+/* Avoid a second floating decoration at the hero-to-About transition on
+   narrow screens. About copy and all other decorative layers are unchanged. */
+@media (max-width: 1023px) {
+  .heroReference + :global(.about) :global(.scallops) {
+    display: none;
   }
 }
