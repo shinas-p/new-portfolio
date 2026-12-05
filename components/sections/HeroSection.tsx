@@ -2,6 +2,7 @@ import React from 'react';
 import Image from 'next/image';
 import { ArrowDown, ArrowUpRight, FolderGit2 } from 'lucide-react';
 import { HERO_DATA } from '@/data/portfolio';
+import styles from './HeroSection.module.css';
 import {
   Asterisk,
   DotMatrix,
@@ -12,10 +13,9 @@ import { BrutalistButton } from '@/components/ui/BrutalistButton';
 
 export function HeroSection() {
   return (
-    <section id="home" className="panel hero">
+    <section id="home" className={`panel hero ${styles.heroReference}`}>
       <Scallops color="red" align="left" />
       <Asterisk className="hero-star" parallaxSpeed={-0.35} />
-      <Ring className="hero-ring" parallaxSpeed={0.3} />
 
       <div className="hero-copy">
         <h1 className="hero-title">
@@ -61,19 +61,21 @@ export function HeroSection() {
 
       <div className="hero-photo">
         <div className="hero-portrait-stage">
-          <div className="photo-block" data-hero-block="" />
+          <div className="photo-block" data-hero-block="" aria-hidden="true" />
+          <span className={styles.pinkArc} aria-hidden="true" />
           <div className="hero-img-wrap" data-hero-photo="">
             <Image
               src={HERO_DATA.image}
               alt={HERO_DATA.imageAlt}
-              width={900}
-              height={1080}
+              width={1122}
+              height={1402}
               priority
-              sizes="(max-width: 640px) 92vw, (max-width: 1024px) 50vw, 46vw"
+              sizes="(max-width: 767px) min(320px, calc(100vw - 36px)), (max-width: 1023px) min(440px, 90vw), min(620px, 50vw)"
               className="hero-img"
             />
           </div>
           <DotMatrix className="hero-dots" />
+          <Ring className="hero-ring" parallaxSpeed={0.3} />
         </div>
       </div>
     </section>
