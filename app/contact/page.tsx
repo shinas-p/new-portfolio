@@ -5,9 +5,18 @@ import { Footer } from '@/components/layout/Footer';
 import { ContactSection } from '@/components/sections/ContactSection';
 
 export const metadata: Metadata = {
-  title: "Let's Connect | Shinas P",
+  title: "Contact | Muhammed Shinas P",
+  alternates: { canonical: '/contact' },
   description:
     'Get in touch with Muhammed Shinas P via email, WhatsApp, GitHub, or LinkedIn.',
+  openGraph: {
+    title: 'Contact | Muhammed Shinas P',
+    description: 'Contact Muhammed Shinas P via email, WhatsApp, GitHub, or LinkedIn.',
+    url: '/contact',
+    type: 'website',
+    siteName: 'Shinas P Portfolio',
+  },
+  twitter: { card: 'summary', title: 'Contact | Muhammed Shinas P', description: 'Contact Muhammed Shinas P.' },
 };
 
 export default function ContactPage() {
