@@ -65,8 +65,8 @@ export const HERO_DATA = {
 export const ABOUT_DATA = {
   heading: 'About Me',
   quote:
-    'I’m a curious mind with a passion for learning, creating, and growing. I believe every experience is an opportunity to discover something new, every challenge is a chance to improve, and every step forward helps shape the person I aspire to become.',
-  highlights: ['curious', 'learning,', 'creating,', 'growing.', 'opportunity', 'improve,', 'forward'],
+    "I'm Muhammed Shinas P, also known as Shinas P, an aspiring AI and web developer based in Calicut, Kerala, India. Currently pursuing a Bachelor of Computer Applications at Shoolini University, I am passionate about building interactive websites, exploring artificial intelligence, and developing practical digital solutions.",
+  highlights: ['AI', 'web', 'developer', 'interactive', 'websites,', 'artificial', 'intelligence,', 'practical', 'digital', 'solutions.'],
   tagline: 'Turning curiosity into clean, expressive web experiences.',
 };
 
