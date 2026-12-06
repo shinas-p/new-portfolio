@@ -18,7 +18,7 @@
 }
 
 .heroReference :global(.hero-title) {
-  font-size: clamp(36px, 5.2vw, 78px);
+  font-size: clamp(44px, 6.2vw, 96px);
 }
 
 .heroReference :global(.hero-photo) {
@@ -114,7 +114,7 @@
   }
 
   .heroReference :global(.hero-title) {
-    font-size: clamp(36px, 8vw, 66px);
+    font-size: clamp(44px, 9.5vw, 76px);
   }
 
   .heroReference :global(.hero-photo) {
@@ -148,7 +148,7 @@
   }
 
   .heroReference :global(.hero-title) {
-    font-size: clamp(30px, 9.2vw, 46px);
+    font-size: clamp(38px, 12vw, 56px);
     margin-bottom: 16px;
   }
 

@@ -20,11 +20,14 @@ export function HeroSection() {
           {HERO_DATA.greeting}
         </p>
         <h1 className="hero-title">
-          <span className="hero-name-highlight" data-hero-stagger="">
-            <span className="mask-wrap">
-              <span className="mask-line" data-hero-line="">
-                {HERO_DATA.name}
-              </span>
+          <span className="mask-wrap">
+            <span className="mask-line hero-name-line" data-hero-line="">
+              Muhammed
+            </span>
+          </span>
+          <span className="mask-wrap">
+            <span className="mask-line hero-name-line" data-hero-line="">
+              Shinas P
             </span>
           </span>
         </h1>

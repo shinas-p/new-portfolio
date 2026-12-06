@@ -551,35 +551,32 @@ p {
 }
 
 .hero-greeting {
-  display: inline-flex;
-  align-items: center;
-  background: #ff7e67;
+  font-family: var(--font-anton), Impact, 'Arial Narrow', sans-serif;
+  font-weight: 400;
+  font-size: clamp(28px, 3.3vw, 50px);
+  line-height: 1.04;
+  letter-spacing: -0.02em;
   color: var(--ink);
-  border: 3px solid var(--ink);
-  box-shadow: 4px 5px 0 var(--ink);
-  border-radius: 8px;
-  padding: 6px 16px;
-  font-family: var(--font-barlow), 'Arial Narrow', sans-serif;
-  font-weight: 800;
-  font-size: clamp(18px, 1.8vw, 24px);
-  line-height: 1.1;
-  margin: 0 0 16px;
+  margin: 0 0 10px;
 }
 
 .hero-title {
-  font-size: clamp(36px, 5.2vw, 78px);
-  line-height: 1.02;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: clamp(6px, 0.9vw, 12px);
+  font-size: clamp(44px, 6.2vw, 96px);
+  line-height: 0.98;
   margin-bottom: 18px;
 }
 
-.hero-name-highlight {
+.hero-name-line {
   display: inline-block;
-  max-width: 100%;
+  width: fit-content;
+  white-space: nowrap;
   background: var(--lime);
-  padding: clamp(8px, 1.2vw, 14px) clamp(14px, 2vw, 24px);
-  border: 3px solid var(--ink);
-  box-shadow: 6px 7px 0 var(--ink);
-  border-radius: 8px;
+  color: var(--ink);
+  padding: 0.04em 0.14em 0.08em;
 }
 
 .hero-intro {
