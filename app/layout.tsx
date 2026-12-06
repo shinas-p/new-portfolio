@@ -24,7 +24,7 @@ const openSans = Open_Sans({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://shinas-new-portfolio.vercel.app'),
+  metadataBase: new URL('https://shinasp.vercel.app'),
   title: 'Muhammed Shinas P | Web Developer Portfolio',
   description:
     'Portfolio of Muhammed Shinas P (Shinas P), a BCA student and aspiring web developer from Calicut, Kerala. Explore his web projects, skills, education and resume.',
