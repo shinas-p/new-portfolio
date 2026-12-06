@@ -15,7 +15,6 @@ export function ProjectsSection() {
 
       <div className="projects-header">
         <SectionHeading
-          eyebrow="04 / SELECTED WORK"
           title="My Projects"
           subtitle="Ideas imagined. Solutions built."
         />

@@ -12,10 +12,7 @@ export function ResumeSection() {
       <Asterisk className="top-star purple-text" parallaxSpeed={0.3} />
 
       <div className="intro">
-        <SectionHeading
-          eyebrow="06 / CURRICULUM VITAE"
-          title={RESUME_DATA.heading}
-        />
+        <SectionHeading title={RESUME_DATA.heading} />
         <h3 className="resume-sub" data-reveal-up="">
           {RESUME_DATA.subheading}
         </h3>

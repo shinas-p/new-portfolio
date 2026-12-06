@@ -13,7 +13,6 @@ export function AchievementsSection() {
 
       <div className="intro">
         <SectionHeading
-          eyebrow="05 / MILESTONES"
           title={
             <span className="long-heading">
               Certificates

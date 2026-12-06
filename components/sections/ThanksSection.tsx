@@ -13,7 +13,7 @@ export function ThanksSection() {
       <Asterisk className="top-star purple-text" parallaxSpeed={-0.3} />
 
       <div className="intro thanks-copy">
-        <SectionHeading eyebrow="07 / GRATITUDE" title={THANKS_DATA.heading} />
+        <SectionHeading title={THANKS_DATA.heading} />
         <p className="thanks-message" data-reveal-up="">
           {THANKS_DATA.message}
         </p>

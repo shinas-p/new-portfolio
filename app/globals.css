@@ -25,7 +25,7 @@
 }
 
 html {
-  scroll-padding-top: calc(var(--nav-h) + 12px);
+  scroll-behavior: auto;
 }
 
 html.lenis,
@@ -160,19 +160,6 @@ p {
 
 .mask-line {
   display: inline-block;
-}
-
-.eyebrow-tag {
-  display: inline-block;
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  background: var(--ink);
-  color: var(--lime);
-  padding: 5px 12px;
-  border-radius: 4px;
-  margin-bottom: 14px;
 }
 
 .subtitle {
@@ -552,15 +539,14 @@ p {
   display: grid;
   grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
   align-items: center;
-  gap: clamp(24px, 4vw, 48px);
-  padding-top: clamp(44px, 5vw, 72px);
+  gap: clamp(20px, 3.5vw, 48px);
+  padding-top: clamp(28px, 3.8vw, 56px);
   padding-bottom: 0;
   padding-right: clamp(16px, 3vw, 48px);
-  min-height: calc(100svh - var(--nav-h));
 }
 
 .hero-copy {
-  padding-bottom: clamp(40px, 6vw, 72px);
+  padding-bottom: clamp(28px, 4vw, 52px);
   z-index: 2;
 }
 
@@ -632,7 +618,8 @@ p {
 
 .hero-portrait-stage {
   position: relative;
-  width: min(100%, 490px);
+  width: min(100%, 440px, calc((100svh - 120px) * 1122 / 1402));
+  aspect-ratio: 1122 / 1402;
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -640,7 +627,7 @@ p {
 
 .photo-block {
   position: absolute;
-  inset: 14% 2% 0 6%;
+  inset: 20% 4% 0 4%;
   background: var(--lime);
   border: 3px solid var(--ink);
   border-bottom: 0;
@@ -652,23 +639,23 @@ p {
   position: relative;
   z-index: 1;
   width: 100%;
+  height: 100%;
   display: flex;
+  align-items: flex-end;
   justify-content: center;
 }
 
 .hero-img {
   width: 100%;
-  max-width: 490px;
-  height: auto;
-  max-height: calc(100svh - 96px);
+  height: 100%;
   object-fit: contain;
-  object-position: bottom;
+  object-position: bottom center;
   display: block;
 }
 
 .hero-dots {
   z-index: 2;
-  right: -12px;
+  right: 4px;
 }
 
 /* =========================================================
@@ -1048,21 +1035,33 @@ p {
 }
 
 .project-track {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  width: 100%;
+  gap: 24px;
+  padding: 4px 0 12px;
+}
+
+.projects-pin-stage[data-projects-pin='horizontal'] .project-track {
   display: flex;
-  gap: 28px;
   width: max-content;
+  gap: 28px;
   padding: 8px 4px 16px;
 }
 
 .project-card {
-  width: clamp(320px, 30vw, 410px);
-  flex-shrink: 0;
+  width: 100%;
   background: var(--paper);
   display: flex;
   flex-direction: column;
-  padding: 14px;
-  gap: 10px;
+  padding: 13px;
+  gap: 9px;
   transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.projects-pin-stage[data-projects-pin='horizontal'] .project-card {
+  width: clamp(310px, 29vw, 395px);
+  flex-shrink: 0;
 }
 
 .project-card:hover {
@@ -1451,7 +1450,8 @@ p {
 
 .thanks-photo-stage {
   position: relative;
-  width: min(100%, 410px);
+  width: min(100%, 360px, calc((100svh - 230px) * 760 / 920));
+  aspect-ratio: 760 / 920;
   display: flex;
   align-items: flex-end;
   justify-content: center;
@@ -1459,7 +1459,7 @@ p {
 
 .arch {
   position: absolute;
-  inset: 10% 4% 0 4%;
+  inset: 14% 4% 0 4%;
   background: var(--orange);
   border: 3px solid var(--ink);
   border-bottom: 0;
@@ -1471,34 +1471,46 @@ p {
   position: relative;
   z-index: 1;
   width: 100%;
+  height: 100%;
   display: flex;
+  align-items: flex-end;
   justify-content: center;
 }
 
 .thanks-img {
-  width: auto;
-  max-width: 92%;
-  height: auto;
-  max-height: min(440px, calc(100svh - 210px));
+  width: 100%;
+  height: 100%;
   object-fit: contain;
-  object-position: bottom;
+  object-position: bottom center;
   display: block;
   filter: drop-shadow(2px 0 #ffffff) drop-shadow(-2px 0 #ffffff);
 }
 
 .thanks-dots {
   z-index: 2;
-  right: -12px;
+  right: 4px;
 }
 
 /* =========================================================
    09. CONTACT PAGE (COMPACT DESKTOP FIT)
    ========================================================= */
 .contact {
-  padding-top: clamp(24px, 3vw, 42px);
-  padding-bottom: clamp(24px, 3vw, 42px);
-  gap: clamp(24px, 4vw, 56px);
+  padding-top: clamp(22px, 2.5vw, 36px);
+  padding-bottom: clamp(22px, 2.5vw, 36px);
+  gap: clamp(24px, 4vw, 52px);
   align-items: center;
+}
+
+.contact .scallops {
+  display: none;
+}
+
+.contact .top-star {
+  top: auto;
+  bottom: 18px;
+  right: auto;
+  left: clamp(18px, 3vw, 48px);
+  font-size: clamp(48px, 5vw, 72px);
 }
 
 .contact-back-wrap {
@@ -1705,20 +1717,6 @@ p {
 /* =========================================================
    RESPONSIVE BREAKPOINTS (1024px, 768px, 640px, 320px)
    ========================================================= */
-@media (max-width: 1023px), (max-height: 639px) {
-  .project-track {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    width: 100%;
-    gap: 22px;
-    padding: 0;
-  }
-
-  .project-card {
-    width: 100%;
-  }
-}
-
 @media (max-width: 1023px) {
   .desktop-nav,
   .nav-cta {
@@ -1727,6 +1725,60 @@ p {
 
   .mobile-menu-btn {
     display: inline-flex;
+  }
+
+  .project-track,
+  .projects-pin-stage[data-projects-pin='horizontal'] .project-track {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    width: 100%;
+    gap: 22px;
+    padding: 0;
+  }
+
+  .project-card,
+  .projects-pin-stage[data-projects-pin='horizontal'] .project-card {
+    width: 100%;
+  }
+
+  .hero,
+  .thanks,
+  .split {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 28px;
+  }
+
+  .hero {
+    padding-top: 28px;
+    padding-bottom: 0;
+    padding-right: clamp(18px, 5vw, 72px);
+  }
+
+  .hero-copy,
+  .thanks-copy {
+    padding-bottom: 0;
+  }
+
+  .hero-portrait-stage {
+    width: min(100%, 380px);
+    margin: 0 auto;
+  }
+
+  .thanks {
+    padding-bottom: 0;
+    padding-right: clamp(18px, 5vw, 72px);
+  }
+
+  .thanks-photo-stage {
+    width: min(100%, 340px);
+    margin: 0 auto;
+  }
+
+  .split-star,
+  .contact .top-star {
+    display: none;
   }
 
   .skills-bento .skill-card,
@@ -1743,60 +1795,70 @@ p {
 
 @media (max-width: 767px) {
   .panel {
-    padding: 64px 5% 56px;
+    padding: 38px 18px;
     background-size: 24px 24px;
+  }
+
+  .scallops,
+  .ring,
+  .top-star {
+    display: none;
   }
 
   .hero,
   .thanks,
   .split {
-    display: flex;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 28px;
+    gap: 20px;
   }
 
   .hero {
-    min-height: auto;
-    padding-top: 38px;
+    padding-top: 18px;
     padding-bottom: 0;
-    padding-right: 5%;
+    padding-right: 18px;
   }
 
-  .hero-copy {
-    padding-bottom: 0;
+  .hero-title {
+    font-size: clamp(44px, 12vw, 64px);
+    margin-bottom: 12px;
+  }
+
+  .hero-intro {
+    font-size: clamp(17px, 4.5vw, 21px);
+    margin-bottom: 16px;
+  }
+
+  .hero-ctas {
+    gap: 10px;
+    margin-bottom: 14px;
   }
 
   .hero-star {
-    bottom: 42%;
-    left: -30px;
-    font-size: 130px;
-    opacity: 0.45;
+    bottom: 12px;
+    left: 6px;
+    font-size: 96px;
+    opacity: 0.4;
   }
 
   .hero-photo {
     width: 100%;
   }
 
-  .hero-img {
-    max-height: 460px;
+  .hero-portrait-stage {
+    width: min(100%, 270px);
   }
 
   .thanks {
     padding-bottom: 0;
-    padding-right: 5%;
+    padding-right: 18px;
   }
 
-  .thanks-copy {
-    padding-bottom: 0;
-  }
-
-  .thanks-img {
-    max-height: 380px;
+  .thanks-photo-stage {
+    width: min(100%, 260px);
   }
 
   .skills-bento,
-  .project-track {
+  .project-track,
+  .projects-pin-stage[data-projects-pin='horizontal'] .project-track {
     grid-template-columns: minmax(0, 1fr);
   }
 
@@ -1854,6 +1916,18 @@ p {
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
+  }
+
+  .projects-pin-stage[data-projects-pin='horizontal'] .project-track {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    width: 100%;
+    gap: 24px;
+    padding: 4px 0 12px;
+  }
+
+  .projects-pin-stage[data-projects-pin='horizontal'] .project-card {
+    width: 100%;
   }
 
   *,

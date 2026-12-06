@@ -12,7 +12,6 @@ export function EducationSection() {
 
       <div className="intro">
         <SectionHeading
-          eyebrow="02 / ACADEMIC JOURNEY"
           title={
             <>
               MY

@@ -15,7 +15,7 @@ export function AboutSection() {
 
       <div className="about-layout">
         <div className="about-header">
-          <SectionHeading eyebrow="01 / WHO I AM" title={ABOUT_DATA.heading} />
+          <SectionHeading title={ABOUT_DATA.heading} />
           <p className="about-tagline brutal pink" data-reveal-up="">
             {ABOUT_DATA.tagline}
           </p>

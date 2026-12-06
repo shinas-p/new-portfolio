@@ -51,7 +51,6 @@ export function ContactSection() {
           </BrutalistButton>
         </div>
         <SectionHeading
-          eyebrow="GET IN TOUCH"
           title={
             <>
               Let’s
