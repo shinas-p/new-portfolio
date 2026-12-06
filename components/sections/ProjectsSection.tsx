@@ -58,11 +58,19 @@ export function ProjectsSection() {
               </div>
 
               <div className="project-body">
-                <h3>{project.name}</h3>
+                <div className="project-title-row">
+                  <h3>{project.name}</h3>
+                  <span className="project-role">{project.role}</span>
+                </div>
                 <p className="project-desc">{project.description}</p>
 
                 <div className="project-tags">
-                  {project.highlights.map((tag) => (
+                  {project.stack.map((tech) => (
+                    <span key={tech} className="project-tag project-stack-tag">
+                      {tech}
+                    </span>
+                  ))}
+                  {project.highlights.slice(0, 2).map((tag) => (
                     <span key={tag} className="project-tag">
                       {tag}
                     </span>

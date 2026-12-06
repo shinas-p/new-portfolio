@@ -7,7 +7,6 @@ import { AboutSection } from '@/components/sections/AboutSection';
 import { EducationSection } from '@/components/sections/EducationSection';
 import { SkillsSection } from '@/components/sections/SkillsSection';
 import { ProjectsSection } from '@/components/sections/ProjectsSection';
-import { AchievementsSection } from '@/components/sections/AchievementsSection';
 import { ResumeSection } from '@/components/sections/ResumeSection';
 import { ThanksSection } from '@/components/sections/ThanksSection';
 
@@ -26,7 +25,7 @@ const profile = {
     alternateName: 'Shinas P',
     url: 'https://shinasp.vercel.app/',
     image: 'https://shinasp.vercel.app/assets/hero.webp',
-    description: 'BCA student and aspiring web developer',
+    description: 'BCA student, aspiring web developer, and AI enthusiast',
     sameAs: [
       'https://github.com/shinas-p',
       'https://www.linkedin.com/in/muhammed-shinas-p',
@@ -49,7 +48,6 @@ export default function HomePage() {
         <EducationSection />
         <SkillsSection />
         <ProjectsSection />
-        <AchievementsSection />
         <ResumeSection />
         <ThanksSection />
       </main>

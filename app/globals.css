@@ -550,19 +550,36 @@ p {
   z-index: 2;
 }
 
+.hero-greeting {
+  display: inline-flex;
+  align-items: center;
+  background: #ff7e67;
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 5px 0 var(--ink);
+  border-radius: 8px;
+  padding: 6px 16px;
+  font-family: var(--font-barlow), 'Arial Narrow', sans-serif;
+  font-weight: 800;
+  font-size: clamp(18px, 1.8vw, 24px);
+  line-height: 1.1;
+  margin: 0 0 16px;
+}
+
 .hero-title {
-  font-size: clamp(58px, 8.2vw, 132px);
-  line-height: 0.98;
-  margin-bottom: 20px;
+  font-size: clamp(36px, 5.2vw, 78px);
+  line-height: 1.02;
+  margin-bottom: 18px;
 }
 
 .hero-name-highlight {
   display: inline-block;
+  max-width: 100%;
   background: var(--lime);
-  padding: 0 12px 4px;
+  padding: clamp(8px, 1.2vw, 14px) clamp(14px, 2vw, 24px);
   border: 3px solid var(--ink);
-  box-shadow: 6px 6px 0 var(--ink);
-  margin-top: 6px;
+  box-shadow: 6px 7px 0 var(--ink);
+  border-radius: 8px;
 }
 
 .hero-intro {
@@ -860,13 +877,29 @@ p {
 
 .timeline-school {
   font-weight: 700;
-  margin-bottom: 4px;
+  margin-bottom: 6px;
+}
+
+.timeline-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
 }
 
 .timeline-place {
   font-size: 16px;
   font-weight: 600;
   color: #2b2b2b;
+}
+
+.timeline-period {
+  font-size: 13px;
+  font-weight: 800;
+  background: var(--paper);
+  border: 2px solid var(--ink);
+  border-radius: 5px;
+  padding: 2px 8px;
 }
 
 /* =========================================================
@@ -1222,6 +1255,26 @@ p {
 
 .project-body h3 {
   margin: 0;
+}
+
+.project-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 10px;
+}
+
+.project-role {
+  font-size: 12px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #333333;
+}
+
+.project-stack-tag {
+  background: var(--lime);
 }
 
 .project-desc {

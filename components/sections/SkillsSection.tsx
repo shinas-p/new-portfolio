@@ -24,7 +24,7 @@ export function SkillsSection() {
       <Asterisk className="top-star" parallaxSpeed={-0.3} />
 
       <SectionHeading
-        title="SKILLS & TOOLS"
+        title="MY SKILLS"
         subtitle="Always learning. Always building."
         centered
       />

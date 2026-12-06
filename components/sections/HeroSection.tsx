@@ -7,26 +7,24 @@ import {
   Asterisk,
   DotMatrix,
   Ring,
-  Scallops,
 } from '@/components/ui/DecorativeShapes';
 import { BrutalistButton } from '@/components/ui/BrutalistButton';
 
 export function HeroSection() {
   return (
     <section id="home" className={`panel hero ${styles.heroReference}`}>
-      <Scallops color="red" align="left" />
       <Asterisk className="hero-star" parallaxSpeed={-0.35} />
 
       <div className="hero-copy">
+        <p className="hero-greeting" data-hero-stagger="">
+          {HERO_DATA.greeting}
+        </p>
         <h1 className="hero-title">
-          <span className="mask-wrap">
-            <span className="mask-line" data-hero-line="">
-              {HERO_DATA.greeting}
-            </span>
-          </span>
-          <span className="mask-wrap">
-            <span className="mask-line hero-name-highlight" data-hero-line="">
-              {HERO_DATA.name}
+          <span className="hero-name-highlight" data-hero-stagger="">
+            <span className="mask-wrap">
+              <span className="mask-line" data-hero-line="">
+                {HERO_DATA.name}
+              </span>
             </span>
           </span>
         </h1>

@@ -42,7 +42,7 @@ export function LedgifyIllustration() {
     <div className="ledgify-art" aria-hidden="true">
       <div className="ledgify-topbar">
         <span className="ledgify-logo">LEDGIFY</span>
-        <span className="ledgify-pill">UNION FINANCE</span>
+        <span className="ledgify-pill">UI MOCKUP</span>
       </div>
       <div className="ledgify-grid">
         <div className="ledgify-stat lime">

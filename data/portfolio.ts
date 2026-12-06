@@ -10,6 +10,7 @@ export interface EducationItem {
   title: string;
   institution: string;
   location: string;
+  period?: string;
   color: BrandColor;
 }
 
@@ -26,6 +27,8 @@ export interface ProjectItem {
   number: string;
   name: string;
   category: string;
+  role: string;
+  stack: string[];
   description: string;
   url: string;
   color: BrandColor;
@@ -48,18 +51,17 @@ export const NAV_ITEMS: NavItem[] = [
   { label: 'Education', id: 'education' },
   { label: 'Skills', id: 'skills' },
   { label: 'Projects', id: 'projects' },
-  { label: 'Achievements', id: 'achievements' },
   { label: 'Resume', id: 'resume' },
   { label: 'Contact', id: 'contact' },
 ];
 
 export const HERO_DATA = {
   greeting: "Hello, I'm",
-  name: 'Shinas P',
+  name: 'Muhammed Shinas P',
   intro:
-    'A passionate student who loves turning curiosity into creativity and ideas into digital reality.',
+    'A BCA student, aspiring web developer, and AI enthusiast from Calicut, Kerala — turning curiosity into interactive web experiences and practical digital solutions.',
   image: '/assets/hero.webp',
-  imageAlt: 'Shinas P in an orange shirt and black cap',
+  imageAlt: 'Muhammed Shinas P in an orange shirt and black cap',
 };
 
 export const ABOUT_DATA = {
@@ -67,7 +69,7 @@ export const ABOUT_DATA = {
   quote:
     "I'm Muhammed Shinas P, also known as Shinas P, an aspiring AI and web developer based in Calicut, Kerala, India. Currently pursuing a Bachelor of Computer Applications at Shoolini University, I am passionate about building interactive websites, exploring artificial intelligence, and developing practical digital solutions.",
   highlights: ['AI', 'web', 'developer', 'interactive', 'websites,', 'artificial', 'intelligence,', 'practical', 'digital', 'solutions.'],
-  tagline: 'Turning curiosity into clean, expressive web experiences.',
+  tagline: 'BCA Undergraduate • Web Developer • AI Enthusiast',
 };
 
 export const EDUCATION_DATA: EducationItem[] = [
@@ -76,6 +78,7 @@ export const EDUCATION_DATA: EducationItem[] = [
     title: 'Bachelor of Computer Applications',
     institution: 'Shoolini University',
     location: 'Himachal Pradesh, India',
+    period: 'Expected Graduation: 2029',
     color: 'lime',
   },
   {
@@ -102,13 +105,13 @@ export const SKILLS_DATA: SkillCategory[] = [
     color: 'lime',
     iconName: 'code',
     items: [
-      'HTML & CSS',
+      'HTML5 & CSS3',
       'JavaScript & TypeScript',
-      'React',
-      'Responsive web design',
+      'React & Next.js',
+      'Tailwind CSS',
+      'Responsive Design',
       'Supabase',
       'Git & GitHub',
-      'Web development fundamentals',
     ],
   },
   {
@@ -120,32 +123,33 @@ export const SKILLS_DATA: SkillCategory[] = [
     items: [
       'ChatGPT',
       'Google Antigravity',
-      'AI-assisted coding',
-      'AI-powered workflows',
+      'AI-Assisted Coding',
+      'AI-Powered Workflows',
     ],
   },
   {
     number: '03',
-    title: 'IT & Productivity',
-    subtitle: 'Core digital & office foundations',
+    title: 'Productivity & IT',
+    subtitle: 'Office tools, documentation & digital workflows',
     color: 'lavender',
     iconName: 'laptop',
     items: [
       'Microsoft Word & Excel',
-      'Microsoft Office',
-      'IT support fundamentals',
+      'Presentation & Documentation',
+      'IT Support Fundamentals',
     ],
   },
   {
     number: '04',
-    title: 'Personal Skills',
-    subtitle: 'Mindset, collaboration & execution',
+    title: 'Languages & Soft Skills',
+    subtitle: 'Communication, collaboration & execution',
     color: 'pink',
     iconName: 'users',
     items: [
-      'Problem-solving & creativity',
-      'Communication & teamwork',
-      'Adaptability & time management',
+      'English & Malayalam',
+      'Problem-Solving & Creativity',
+      'Communication & Teamwork',
+      'Adaptability & Time Management',
     ],
   },
 ];
@@ -155,6 +159,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     number: '01',
     name: 'Al Marakish Library',
     category: 'Library Software',
+    role: 'Full-Stack Developer',
+    stack: ['React', 'TypeScript', 'Supabase'],
     description:
       'Library management software designed to organize catalogs, track lending, and streamline student and admin workflows.',
     url: 'https://almarakishlibrary.vercel.app',
@@ -167,6 +173,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     number: '02',
     name: 'Emergio Education',
     category: 'EdTech Platform',
+    role: 'Frontend Developer',
+    stack: ['React', 'Tailwind CSS', 'TypeScript'],
     description:
       'Educational website crafted with clear programme discovery, modern typography, and engaging learner-focused navigation.',
     url: 'https://emergioeducation.vercel.app',
@@ -179,6 +187,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     number: '03',
     name: 'Scoot Dash Pro',
     category: 'Analytics Dashboard',
+    role: 'Web App Developer',
+    stack: ['React', 'TypeScript', 'CSS'],
     description:
       'Delivery, mileage, earnings, and profit tracking dashboard built for delivery partners to monitor real performance.',
     url: 'https://scootdash.vercel.app',
@@ -191,6 +201,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     number: '04',
     name: 'Hadith Literature Festival',
     category: 'Event Platform',
+    role: 'Web Developer',
+    stack: ['React', 'Tailwind CSS', 'Supabase'],
     description:
       'Festival website and contribution management platform featuring event schedules, highlights, and participant coordination.',
     url: 'https://hadithliteraturefestival.vercel.app',
@@ -203,6 +215,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     number: '05',
     name: 'Shipz Store',
     category: 'Campus E-Commerce',
+    role: 'Full-Stack Developer',
+    stack: ['Next.js', 'React', 'Supabase'],
     description:
       'Campus e-commerce platform built for quick browsing and ordering of everyday student and hostel essentials.',
     url: 'https://shipz.store',
@@ -215,6 +229,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
     number: '06',
     name: 'Ledgify',
     category: 'Finance Platform',
+    role: 'Web App Developer',
+    stack: ['React', 'TypeScript', 'Supabase'],
     description:
       'Student union and club finance management platform for transparent expense tracking, budgets, and ledger reporting.',
     url: 'https://uni-dup.vercel.app',

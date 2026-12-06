@@ -37,7 +37,12 @@ export function EducationSection() {
             <article className={`brutal timeline-card ${item.color}`}>
               <h3>{item.title}</h3>
               <p className="timeline-school">{item.institution}</p>
-              <small className="timeline-place">{item.location}</small>
+              <div className="timeline-meta">
+                <small className="timeline-place">{item.location}</small>
+                {item.period && (
+                  <span className="timeline-period">{item.period}</span>
+                )}
+              </div>
             </article>
           </div>
         ))}

@@ -10,14 +10,14 @@ const anton = Anton({
 });
 
 const barlow = Barlow_Condensed({
-  weight: ['400', '500', '600', '700', '800'],
+  weight: ['600', '700', '800'],
   subsets: ['latin'],
   variable: '--font-barlow',
   display: 'swap',
 });
 
 const openSans = Open_Sans({
-  weight: ['400', '600', '700'],
+  weight: ['400', '700'],
   subsets: ['latin'],
   variable: '--font-open-sans',
   display: 'swap',
@@ -47,11 +47,9 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_IN',
     siteName: 'Shinas P Portfolio',
-    images: [{ url: '/assets/hero.webp', alt: 'Muhammed Shinas P' }],
   },
   twitter: {
-    card: 'summary',
-    images: ['/assets/hero.webp'],
+    card: 'summary_large_image',
     title: 'Muhammed Shinas P | Web Developer Portfolio',
     description:
       'Explore the education, skills, and web development projects of Muhammed Shinas P.',
