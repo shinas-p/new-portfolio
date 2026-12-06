@@ -18,14 +18,14 @@ export const metadata: Metadata = {
 const profile = {
   '@context': 'https://schema.org',
   '@type': 'ProfilePage',
-  url: 'https://shinas-new-portfolio.vercel.app/',
+  url: 'https://shinasp.vercel.app/',
   mainEntity: {
     '@type': 'Person',
-    '@id': 'https://shinas-new-portfolio.vercel.app/#person',
+    '@id': 'https://shinasp.vercel.app/#person',
     name: 'Muhammed Shinas P',
     alternateName: 'Shinas P',
-    url: 'https://shinas-new-portfolio.vercel.app/',
-    image: 'https://shinas-new-portfolio.vercel.app/assets/hero.webp',
+    url: 'https://shinasp.vercel.app/',
+    image: 'https://shinasp.vercel.app/assets/hero.webp',
     description: 'BCA student and aspiring web developer',
     sameAs: [
       'https://github.com/shinas-p',
