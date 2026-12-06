@@ -24,9 +24,10 @@ const openSans = Open_Sans({
 });
 
 export const metadata: Metadata = {
-  title: 'Shinas P | Creative Developer Portfolio',
+  metadataBase: new URL('https://shinas-new-portfolio.vercel.app'),
+  title: 'Muhammed Shinas P | Web Developer Portfolio',
   description:
-    'Portfolio of Muhammed Shinas P — BCA student and aspiring web developer crafting interactive Neo-Brutalist web experiences, dashboards, and digital products.',
+    'Portfolio of Muhammed Shinas P (Shinas P), a BCA student and aspiring web developer from Calicut, Kerala. Explore his web projects, skills, education and resume.',
   keywords: [
     'Shinas P',
     'Muhammed Shinas P',
@@ -40,16 +41,18 @@ export const metadata: Metadata = {
     icon: '/icon.svg',
   },
   openGraph: {
-    title: 'Shinas P | Creative Developer Portfolio',
+    title: 'Muhammed Shinas P | Web Developer Portfolio',
     description:
       'Explore the education, skills, and web development projects of Muhammed Shinas P.',
     type: 'website',
     locale: 'en_IN',
     siteName: 'Shinas P Portfolio',
+    images: [{ url: '/assets/hero.webp', alt: 'Muhammed Shinas P' }],
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'Shinas P | Creative Developer Portfolio',
+    card: 'summary',
+    images: ['/assets/hero.webp'],
+    title: 'Muhammed Shinas P | Web Developer Portfolio',
     description:
       'Explore the education, skills, and web development projects of Muhammed Shinas P.',
   },
